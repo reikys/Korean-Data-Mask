@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.csv
+*.xlsx
+!examples/synthetic.csv
+!examples/synthetic.xlsx
